@@ -1,0 +1,279 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --feu-green: #006b3f;
+    --feu-green-dark: #064b36;
+    --feu-green-light: #e9f3ed;
+    --feu-gold: #f4c542;
+    --feu-gold-light: #fff5d6;
+    --page-bg: #f4f7f3;
+    --card-bg: #ffffff;
+    --text-main: #18352a;
+    --text-muted: #66776e;
+    --border: #dce6df;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--page-bg);
+    color: var(--text-main);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: var(--feu-green);
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--feu-green-dark);
+}
+
+.site-header {
+    background: var(--feu-green);
+    border-bottom: 5px solid var(--feu-gold);
+    color: white;
+}
+
+.nav-inner {
+    width: min(1100px, calc(100% - 36px));
+    min-height: 76px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.brand:hover {
+    color: var(--feu-gold-light);
+}
+
+.brand strong,
+.brand small {
+    display: block;
+}
+
+.brand small {
+    margin-top: 3px;
+    color: var(--feu-gold);
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+}
+
+.brand-mark {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--feu-gold);
+    color: var(--feu-green-dark);
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.site-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    color: var(--feu-gold);
+}
+
+.site-nav form {
+    margin: 0;
+}
+
+.nav-login,
+.nav-logout {
+    padding: 9px 14px;
+    border: 1px solid var(--feu-gold);
+    border-radius: 8px;
+    background: var(--feu-gold);
+    color: var(--feu-green-dark) !important;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.page-shell {
+    width: min(1100px, calc(100% - 36px));
+    min-height: calc(100vh - 150px);
+    margin: 38px auto;
+}
+
+.page-shell h1 {
+    margin-top: 0;
+    color: var(--feu-green-dark);
+}
+
+.page-shell article,
+.page-card,
+.form-card {
+    margin: 16px 0;
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--card-bg);
+    box-shadow: 0 6px 18px rgb(20 60 40 / 6%);
+}
+
+.page-shell article h2 {
+    margin-top: 0;
+}
+
+.page-shell article p,
+.page-card p {
+    color: var(--text-muted);
+}
+
+.page-shell form:not(.site-nav form) {
+    margin-top: 16px;
+}
+
+.page-shell label {
+    display: block;
+    margin: 14px 0 6px;
+    color: var(--feu-green-dark);
+    font-weight: 700;
+}
+
+.page-shell input,
+.page-shell select,
+.page-shell textarea,
+input,
+select,
+textarea {
+    max-width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #bdcec2;
+    border-radius: 8px;
+    background: white;
+    color: var(--text-main);
+}
+
+.page-shell input:not([type="checkbox"]),
+.page-shell select,
+.page-shell textarea {
+    width: 100%;
+}
+
+button,
+.button {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--feu-green);
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.button:hover {
+    background: var(--feu-green-dark);
+    color: white;
+}
+
+.success-message {
+    margin-bottom: 20px;
+    padding: 12px 16px;
+    border-left: 5px solid var(--feu-green);
+    border-radius: 8px;
+    background: var(--feu-green-light);
+    color: var(--feu-green-dark);
+}
+
+.site-footer {
+    padding: 22px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.site-footer span {
+    color: var(--feu-gold);
+}
+
+/* FEU-inspired colors for Breeze authentication pages */
+body.bg-gray-100 {
+    background: var(--page-bg) !important;
+}
+
+.bg-white {
+    background-color: var(--card-bg) !important;
+}
+
+.text-gray-900 {
+    color: var(--text-main) !important;
+}
+
+.bg-gray-800 {
+    background-color: var(--feu-green) !important;
+}
+
+.text-indigo-600 {
+    color: var(--feu-green) !important;
+}
+
+.border-indigo-400 {
+    border-color: var(--feu-gold) !important;
+}
+
+@media (max-width: 700px) {
+    .nav-inner {
+        padding: 16px 0;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .site-nav {
+        gap: 12px;
+    }
+
+    .page-shell {
+        margin-top: 24px;
+    }
+}
+
+.status-done {
+    color: var(--feu-green);
+}
+
+.status-pending {
+    color: #9a6b00;
+}
+
+.page-shell article a {
+    text-decoration: none;
+}
+
+.page-shell article a:hover {
+    text-decoration: underline;
+}
