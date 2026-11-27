@@ -3,14 +3,16 @@
 @section('title', 'Edit Task')
 
 @section('content')
-    <h1>Edit Task</h1>
+    <section class="form-card">
+        <h1>Edit Task</h1>
 
-    <form action="{{ route('tasks.update', $task) }}" method="POST">
-        @csrf
-        @method('PUT')
+        <form action="{{ route('tasks.update', $task) }}" method="POST">
+            @csrf
+            @method('PUT')
 
-        @include('tasks._form')
+            @include('tasks._form')
 
-        <button type="submit">Update Task</button>
-    </form>
+            <button type="submit">Update Task</button>
+        </form>
+    </section>
 @endsection

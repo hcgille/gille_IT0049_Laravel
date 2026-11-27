@@ -3,13 +3,15 @@
 @section('title', 'Create Task')
 
 @section('content')
-    <h1>Create a Task</h1>
+    <section class="form-card">
+        <h1>Create a Task</h1>
 
-    <form action="{{ route('tasks.store') }}" method="POST">
-        @csrf
+        <form action="{{ route('tasks.store') }}" method="POST">
+            @csrf
 
-        @include('tasks._form')
+            @include('tasks._form')
 
-        <button type="submit">Save Task</button>
-    </form>
+            <button type="submit">Save Task</button>
+        </form>
+    </section>
 @endsection
